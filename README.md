@@ -67,8 +67,9 @@ MPPvP and MPPvP4 lobbies can't see each other. All players must have the same bu
 
 ### Credits
 
-- **Megax** ([TheMegax](https://github.com/TheMegax)) — original Mewtiplayer mod, ParaboxAPI and the [Mewjector](https://github.com/TheMegax/Mewjector) loader (`version.dll`). MPPvP is a fork of Mewtiplayer, made with Megax's permission.
-- **MAXDOR** — MPPvP: PvP mode, 4-player mode, port to Mewgenics 1.2.
+- **Megax** ([TheMegax](https://github.com/TheMegax)) — original Mewtiplayer mod. MPPvP is a fork of Mewtiplayer, made with Megax's permission.
+- **MAXDOR** — MPPvP: PvP mode, 4-player mode, port to Mewgenics 1.2; ParaboxAPI.
+- The mod is loaded by [Mewjector](https://github.com/TheMegax/Mewjector) (`version.dll`).
 - Also by MAXDOR: [NEW GAME PLUS](https://www.nexusmods.com/mewgenics/mods/354) on Nexus Mods.
 
 This is a fan-made mod, not affiliated with the developers of Mewgenics.
@@ -135,8 +136,9 @@ This is a fan-made mod, not affiliated with the developers of Mewgenics.
 
 ### Авторы
 
-- **Megax** ([TheMegax](https://github.com/TheMegax)) — оригинальный мод Mewtiplayer, ParaboxAPI и загрузчик [Mewjector](https://github.com/TheMegax/Mewjector) (`version.dll`). MPPvP — форк Mewtiplayer, сделан с разрешения Megax.
-- **MAXDOR** — MPPvP: PvP-режим, режим на 4 игроков, порт на Mewgenics 1.2.
+- **Megax** ([TheMegax](https://github.com/TheMegax)) — оригинальный мод Mewtiplayer. MPPvP — форк Mewtiplayer, сделанный с разрешения Megax.
+- **MAXDOR** — MPPvP: PvP-режим, режим на 4 игроков, порт на Mewgenics 1.2; ParaboxAPI.
+- Мод загружается через [Mewjector](https://github.com/TheMegax/Mewjector) (`version.dll`).
 - Также от MAXDOR: [NEW GAME PLUS](https://www.nexusmods.com/mewgenics/mods/354) на Nexus Mods.
 
 Это фанатский мод, он не связан с разработчиками Mewgenics.
