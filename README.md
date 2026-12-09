@@ -3,6 +3,9 @@
 **MPPvP** is an unofficial PvP mod for Mewgenics, a fork of the **Mewtiplayer** multiplayer mod.
 Instead of fighting bosses alone, players meet each other in duels: your team of cats against your friend's team.
 
+> **Playtest build.** The current version (1.2) is a build for playtesting: things may break, and feedback is very welcome.
+> **Версия для плейтеста.** Текущая версия (1.2) — сборка для плейтеста: что-то может работать нестабильно, отзывы очень приветствуются.
+
 [English](#english) · [Русский](#русский)
 
 ---
@@ -16,7 +19,8 @@ Instead of fighting bosses alone, players meet each other in duels: your team of
 | **MPPvP** | 2 | `MPPvP_2players_1.2.zip` |
 | **MPPvP4** | 2–4 | `MPPvP4_4players_1.2.zip` |
 
-Download them from the [Releases](../../releases) page.
+Download them from the [Releases](../../releases) page ([latest release: 1.2 playtest](../../releases/tag/v1.2)).
+This is a **playtest** version: expect bugs and please report them.
 Both builds are for **Mewgenics 1.2** (hotfix of December 4). They will not work on 1.1.
 
 ### How it works
@@ -85,7 +89,8 @@ This is a fan-made mod, not affiliated with the developers of Mewgenics.
 | **MPPvP** | 2 | `MPPvP_2players_1.2.zip` |
 | **MPPvP4** | 2–4 | `MPPvP4_4players_1.2.zip` |
 
-Скачать можно на странице [Releases](../../releases).
+Скачать можно на странице [Releases](../../releases) ([последний релиз: 1.2 playtest](../../releases/tag/v1.2)).
+Это версия для **плейтеста**: возможны баги, пожалуйста, сообщайте о них.
 Обе сборки для **Mewgenics 1.2** (хотфикс от 4 декабря). На версии 1.1 не работают.
 
 ### Как это работает
